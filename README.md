@@ -21,7 +21,7 @@ A responsive and modern NGO landing page created for the She Can Foundation .
 - Bootstrap Icons
 
 ## Live Website
-
+https://shubhrasahoo1729.github.io/SheCanFoundationTask/
 
 
 ## Developed By
