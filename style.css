@@ -1,0 +1,204 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: #fff8f5;
+  color: #222;
+  overflow-x: hidden;
+  transition: 0.4s;
+}
+
+.textcolor{
+    color: #ac4121;
+}
+
+
+.custom-navbar{
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+}
+
+.logo{
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.nav-link{
+  color: white !important;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover{
+  color: #ff5c35 !important;
+}
+
+
+.hero-section{
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.65)
+    ),
+    url("https://childhope.org.ph/wp-content/uploads/2023/09/Childhope-Philippines-feeding-program-for-street-children.jpg");
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero-text{
+  animation: fadeInLeft 1s ease;
+}
+
+.hero-image{
+  max-width: 380px;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero-btn{
+  background: #ff5c35;
+  color: white;
+  border: none;
+  padding: 14px 32px;
+  border-radius: 50px;
+  transition: 0.4s;
+}
+
+.hero-btn:hover{
+  transform: translateY(-4px);
+  background: #ff784f;
+  color: white;
+}
+
+
+.section-title{
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #ff5c35;
+}
+
+.section-subtitle{
+  color: #666;
+}
+
+.info-card{
+  background: white;
+  padding: 40px 25px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.info-card:hover{
+  transform: translateY(-10px);
+}
+
+.card-icon{
+  font-size: 3rem;
+  color: #ff5c35;
+  margin-bottom: 20px;
+}
+
+
+.mission-section{
+  background: #fff;
+}
+
+.mission-text{
+  line-height: 1.9;
+  color: #555;
+}
+
+.footer{
+  background: #111;
+  color: white;
+}
+
+.social-icons i{
+  font-size: 1.4rem;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons i:hover{
+  color: #ff5c35;
+}
+
+
+.dark-mode{
+  background: #121212;
+  color: white;
+}
+
+.dark-mode .about-section,
+.dark-mode .mission-section{
+  background: #1a1a1a;
+}
+
+.dark-mode .info-card{
+  background: #222;
+  color: white;
+}
+
+.dark-mode .mission-text,
+.dark-mode .section-subtitle{
+  color: #ccc;
+}
+
+
+@keyframes float{
+
+  0%{
+    transform: translateY(0);
+  }
+
+  50%{
+    transform: translateY(-12px);
+  }
+
+  100%{
+    transform: translateY(0);
+  }
+
+}
+
+@keyframes fadeInLeft{
+
+  from{
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+
+  to{
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+}
+
+@media(max-width: 992px){
+
+  .hero-text{
+    text-align: center;
+    margin-top: 120px;
+  }
+
+  .hero-image{
+    margin-top: 40px;
+  }
+
+  .section-title{
+    font-size: 2rem;
+  }
+
+}
